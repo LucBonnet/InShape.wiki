@@ -12,5 +12,5 @@ Com isso, o software poderia mostrar aos iniciantes que procuram uma vida saudá
 
 # Análise de reuso
 
-Nós iremos utilizar um nível de reuso de componentes, pela praticidade de implantação de itens necessário para o projeto como por exemplo o componente de agenda, e com as técnicas como orientação a serviços, pela segregação do sistema e a facilidade no reuso de componentes.
+Nós iremos utilizar um nível de reuso de componentes, pela praticidade de implantação de itens necessário para o projeto como por exemplo o componente de agenda, e o nível de reuso de objetos e funções, utilizando bibliotecas e frameworks já existentes, e com as técnicas como orientação a serviços, pela segregação do sistema e a facilidade no reuso de componentes.
 
