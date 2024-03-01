@@ -1,8 +1,10 @@
-# Definição do Projeto
+# InShape
+
+## Definição do Projeto
 
 O projeto será um software para academias que unificam a nutrição, treino e marcação de horários com profissionais da academia.
 
-# Justificativa
+## Justificativa
 
 Quando pensamos em iniciar uma vida é lógico pensarmos em iniciar uma academia, mas uma das principais formas de ter uma vida saudável é manter uma alimentação saudável, como falado nesta reportagem sobre como uma alimentação saudável ajuda na prevenção de várias doenças [Link reportagem sobre alimentação saudável](https://g1.globo.com/sc/santa-catarina/especial-publicitario/hospital-sao-jose/noticia/2022/06/30/entenda-a-importancia-de-ter-uma-alimentacao-saudavel.ghtml).
 
