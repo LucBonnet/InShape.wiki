@@ -18,6 +18,7 @@
 * Victor Alexandre 
 
 **Restrições:**
+* Desenvolver nos laboratórios da FEI
 
 **Premissas:**
 * O projeto será desenvolvido nos laboratórios da FEI na disciplina CC7540 - Gestão de Projetos de Software e na disciplina CC7532 - Tópicos Avançados de Engenharia de Software.
