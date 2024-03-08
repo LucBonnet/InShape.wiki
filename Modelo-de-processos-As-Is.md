@@ -1,5 +1,3 @@
-# Modelo de processos As Is
-
 Fluxo de agendamento com Personal Trainer
 
 ![image](https://github.com/LucBonnet/InShape/assets/36719698/47b98e9a-db1f-4275-adf0-183c1991c12e)
