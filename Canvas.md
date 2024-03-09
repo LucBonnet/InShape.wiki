@@ -45,3 +45,13 @@
 * O aplicativo deve permitir que o personal trainer devolva o plano de exercícios solicitado
 * O aplicativo deve permitir que o aluno consulte o seu plano de exercícios solicitado a qualquer momento
 
+**Justificativa:**
+* Dificuldade na comunicação com profissionais da academia
+* Falta de iniciativas para o início de uma dieta
+
+**Benefícios:**
+* Oferecer um caminho simples para começar uma dieta
+* Facilitar a consulta da sua dieta e a compra do seu cardápio
+* Facilitar o contato com um nutricionista
+* Facilitar o contato com um personal trainer
+* Facilitar a solicitação de uma lista de exercícios
