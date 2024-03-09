@@ -31,6 +31,6 @@
 * O desenvolvimento do projeto atrasar e não conseguirmos terminar no tempo estimado
 
 **Custos:** 
-* 4 hrs/semana -> R$50,00/hr => R$800,00/mês para cada integrante do projeto
+* Mão de obra: 4 hrs/semana -> R$50,00/hr => R$800,00/mês para cada integrante do projeto
 
 
