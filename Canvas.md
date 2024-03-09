@@ -33,4 +33,15 @@
 **Custos:** 
 * Mão de obra: 4 hrs/semana -> R$50,00/hr => R$800,00/mês para cada integrante do projeto
 
+**Requisitos:** 
+* O aplicativo deve disponibilizar uma forma do aluno agendar um horário com um personal trainer da academia
+* O aplicativo deve disponibilizar uma forma do aluno agendar um horário com um nutricionista da academia
+* O aplicativo deve disponibilizar uma forma do aluno solicitar um plano de dieta
+* O aplicativo deve permitir que o nutricionista devolva o plano de dieta solicitado
+* O aplicativo deve permitir que o aluno consulte a sua dieta solicitada a qualquer momento
+* O aplicativo deve permitir que o aluno consulte os valores do seu cardápio em diferentes supermercados
+* O aplicativo deve permitir que o aluno seja redirecionado para o site do supermercado com o carrinho de compras montado
+* O aplicativo deve disponibilizar uma forma do aluno solicitar um plano de exercícios
+* O aplicativo deve permitir que o personal trainer devolva o plano de exercícios solicitado
+* O aplicativo deve permitir que o aluno consulte o seu plano de exercícios solicitado a qualquer momento
 
