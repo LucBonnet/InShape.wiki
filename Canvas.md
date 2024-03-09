@@ -1,3 +1,7 @@
+
+![image](https://github.com/LucBonnet/InShape/assets/36719698/b446ca00-b7fa-4343-aa60-dc834ea0e442)
+
+
 **Objetivo:** 
 * Criar um aplicativo de academia para mostrar aos iniciantes que procuram uma vida saudável a importância da conciliação da pratica de exercícios e uma boa alimentação
 * 5% dos alunos utilizando o aplicativo no primeiro mês
