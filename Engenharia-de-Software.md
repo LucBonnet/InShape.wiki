@@ -7,3 +7,8 @@
 ## Fluxo de agendamento com Nutricionista
 
 ![image](https://github.com/LucBonnet/InShape/assets/36719698/1d19b92e-3916-435f-9e5f-bc1374eb68ec)
+
+
+# Modelo de processos To Be
+
+![image](https://github.com/LucBonnet/InShape/assets/36719698/126fe657-a15d-4510-b191-c40a1b4273db)
