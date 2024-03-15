@@ -31,3 +31,6 @@
 ![image](https://github.com/LucBonnet/InShape/assets/121246731/593c4619-8268-40ec-97b2-745ee1d79d24)
 
 ![DescriçãoTarefasToBe drawio](https://github.com/LucBonnet/InShape/assets/36719698/a3aaa668-4b58-447d-bbde-f42b3887a62c)
+
+
+![DescriçãoTarefasToBe drawio](https://github.com/LucBonnet/InShape/assets/125418231/96d1b01e-4181-4475-8754-025dfa37b75d)
