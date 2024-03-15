@@ -23,3 +23,6 @@
 ## Agendamento com profissionais da academia
 
 ![image](https://github.com/LucBonnet/InShape/assets/121246731/f8034c57-c801-4c86-ae97-17e59bd81be2)
+
+## Detalhamento das Tarefas
+
