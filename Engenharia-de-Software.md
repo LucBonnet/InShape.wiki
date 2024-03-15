@@ -19,3 +19,7 @@
 ## Solicitação do Plano de Exercícios
 
 ![Modelo de Processos To Be da solicitação do Plano de Exercícios](https://github.com/LucBonnet/InShape/assets/125418231/1ce18d7d-12b5-4f34-bc06-8ad8d47224dc)
+
+## Agendamento com profissionais da academia
+
+![image](https://github.com/LucBonnet/InShape/assets/121246731/f8034c57-c801-4c86-ae97-17e59bd81be2)
