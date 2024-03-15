@@ -27,3 +27,4 @@
 # Detalhamento das Tarefas
 
 ## Verificar disponibilidade do profissional
+![image](https://github.com/LucBonnet/InShape/assets/121246731/593c4619-8268-40ec-97b2-745ee1d79d24)
