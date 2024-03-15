@@ -24,9 +24,8 @@
 
 ![image](https://github.com/LucBonnet/InShape/assets/121246731/f8034c57-c801-4c86-ae97-17e59bd81be2)
 
-# Detalhamento das Tarefas To Be
+## Detalhamento das Tarefas To Be
 
-## Verificar disponibilidade do profissional
 ![image](https://github.com/LucBonnet/InShape/assets/121246731/593c4619-8268-40ec-97b2-745ee1d79d24)
 
 ![DescriçãoTarefasToBe drawio](https://github.com/LucBonnet/InShape/assets/36719698/a3aaa668-4b58-447d-bbde-f42b3887a62c)
