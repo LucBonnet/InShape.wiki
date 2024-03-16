@@ -1,4 +1,4 @@
-- ## [Descrição do projeto](https://github.com/LucBonnet/InShape/wiki/InShape)
+- ## [Descrição do projeto](https://github.com/LucBonnet/InShape/wiki)
 - ## Engenharia de Software
   - ### [Modelo de processo As Is](https://github.com/LucBonnet/InShape/wiki/Modelo-de-processo-As-Is)
   - ### [Modelo de processo To Be](https://github.com/LucBonnet/InShape/wiki/Modelo-de-processo-To-Be)
