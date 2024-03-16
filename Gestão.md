@@ -5,8 +5,8 @@
 # ICS - Itens de configuração
 
 - Modelo Processo de Negócio As Is
- - 
 - Modelo Processo de Negócio To Be
+> Demonstrar o fluxo de solução proposta pelo sistema
 - Diagrama de Casos de Uso
 - Modelo Canvas
 - Requisitos
