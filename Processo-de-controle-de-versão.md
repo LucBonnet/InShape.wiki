@@ -6,7 +6,7 @@
 ![image](https://github.com/LucBonnet/InShape/assets/125418231/ee78bfaa-d4f8-4d36-9b64-8707bd366080)
 - Clique no id da alteração que deseja ver no canto direito
 ![image](https://github.com/LucBonnet/InShape/assets/125418231/c89f7b82-318c-46fa-8e68-f541936b441d)
-## Comparar versões
+## Como comparar versões
 - Para comparar as versões selecione no check box as versões que serão comparadas
 ![image](https://github.com/LucBonnet/InShape/assets/125418231/82ee6e5f-a435-4b8c-b882-27bfaebdcc5e)
 - Clique na opção Comparar revisões
