@@ -5,5 +5,11 @@
 # ICS - Itens de configuração
 
 - Modelo Processo de Negócio As Is
+ - 
 - Modelo Processo de Negócio To Be
 - Diagrama de Casos de Uso
+- Modelo Canvas
+- Requisitos
+- Diagrama de Classes
+- Github
+
