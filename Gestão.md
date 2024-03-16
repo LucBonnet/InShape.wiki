@@ -5,7 +5,7 @@
 # ICS - Itens de configuração
 
 - Modelo Processo de Negócio As Is
-
+  - Descrever como o processo é feito antes do sistema, mostrando os problemas a serem resolvidos
 - Modelo Processo de Negócio To Be
   - Demonstrar o fluxo de solução proposta pelo sistema
 - Diagrama de Casos de Uso
