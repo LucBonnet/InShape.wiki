@@ -15,7 +15,7 @@
 - Requisitos
   - Listar as funcionalidades do sistema
 - Diagrama de Classes
-  - Descreve 
+  - Descrever os atributos, métodos e relacionamento das classes do sistema
 - Github
   - Versionamento dos códigos e modelos
 
