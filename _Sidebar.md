@@ -1,10 +1,10 @@
-- # [Descrição do projeto](https://github.com/LucBonnet/InShape/wiki/InShape)
-- # Engenharia de Software
-  - ## [Modelo de processo As Is](https://github.com/LucBonnet/InShape/wiki/Modelo-de-processo-As-Is)
-  - ## [Modelo de processo To Be](https://github.com/LucBonnet/InShape/wiki/Modelo-de-processo-To-Be)
-- # Gestão
-  - ## [Modelo de Processo Canvas](https://github.com/LucBonnet/InShape/wiki/Modelo-de-Processo-Canvas)
-  - ## Plano de Gestão de Configuração
-    - ### [ICS - itens de configuração de software](https://github.com/LucBonnet/InShape/wiki/ICS-%E2%80%90-Itens-de-configura%C3%A7%C3%A3o-de-software)
-    - ### [Processo de alterações](https://github.com/LucBonnet/InShape/wiki/Processo-de-altera%C3%A7%C3%B5es)
-    - ### [Processo de controle de versão](https://github.com/LucBonnet/InShape/wiki/Processo-de-controle-de-vers%C3%A3o)
+- ## [Descrição do projeto](https://github.com/LucBonnet/InShape/wiki/InShape)
+- ## Engenharia de Software
+  - ### [Modelo de processo As Is](https://github.com/LucBonnet/InShape/wiki/Modelo-de-processo-As-Is)
+  - ### [Modelo de processo To Be](https://github.com/LucBonnet/InShape/wiki/Modelo-de-processo-To-Be)
+- ## Gestão
+  - ### [Modelo de Processo Canvas](https://github.com/LucBonnet/InShape/wiki/Modelo-de-Processo-Canvas)
+  - ### Plano de Gestão de Configuração
+    - #### [ICS - itens de configuração de software](https://github.com/LucBonnet/InShape/wiki/ICS-%E2%80%90-Itens-de-configura%C3%A7%C3%A3o-de-software)
+    - #### [Processo de alterações](https://github.com/LucBonnet/InShape/wiki/Processo-de-altera%C3%A7%C3%B5es)
+    - #### [Processo de controle de versão](https://github.com/LucBonnet/InShape/wiki/Processo-de-controle-de-vers%C3%A3o)
