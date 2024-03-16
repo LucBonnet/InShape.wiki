@@ -5,17 +5,23 @@
 # ICS - Itens de configuração
 
 - Modelo Processo de Negócio As Is
-  - Descrever como o processo é feito antes do sistema, mostrando os problemas a serem resolvidos
+  - **Objetivo:** Descrever como o processo é feito antes do sistema, mostrando os problemas a serem resolvidos
+  - **Autor:** Desenvolvido por toda equipe
 - Modelo Processo de Negócio To Be
-  - Demonstrar o fluxo de solução proposta pelo sistema
+  - **Objetivo:** Demonstrar o fluxo de solução proposta pelo sistema
+  - **Autor:** Desenvolvido por toda equipe
 - Diagrama de Casos de Uso
-  - Descrever as relações entre os atores do sistema com as funcionalidades
+  - **Objetivo:** Descrever as relações entre os atores do sistema com as funcionalidades
 - Modelo Canvas
-  - Descrição geral do projeto
+  - **Objetivo:** Descrição geral do projeto
+  - **Autor:** Desenvolvido por toda equipe
 - Requisitos
-  - Listar as funcionalidades do sistema
+  - **Objetivo:** Listar as funcionalidades do sistema
+  - **Autor:** Pedro e Lucas
 - Diagrama de Classes
-  - Descrever os atributos, métodos e relacionamento das classes do sistema
+  - **Objetivo:** Descrever os atributos, métodos e relacionamento das classes do sistema
+  - **Autor:** Será desenvolvido pela equipe
 - Github
-  - Versionamento dos códigos e modelos
+  - **Objetivo:** Versionamento dos códigos e modelos
+  - **Autor:** Desenvolvido por toda equipe
 
