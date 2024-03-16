@@ -1,1 +1,3 @@
-Processos:
+- Descrever a alteração no repositório informando o que foi alterado e a data
+- Identificar os diagramas que foram criados com base no que foi alterado
+- Corrigir os itens de configurações dependentes com base na alteração
