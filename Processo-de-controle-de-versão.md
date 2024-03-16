@@ -1,1 +1,2 @@
-Descrição
+- Processo baseado na opção disponibilizada pelo GitHub
+- Toda vez que é salvo uma alteração, nós criamos uma descrição e o GitHub cria uma nova versão armazenando o que foi alterado
