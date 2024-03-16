@@ -1,1 +1,1 @@
-![Modelo de Processo Canvas](https://github.com/LucBonnet/InShape/assets/36719698/f858f84b-b4e5-466a-be62-4d5f63d7639b)
+![Modelo de Processo Canvas](https://github.com/LucBonnet/InShape/assets/125418231/02a9e967-733b-41fa-9ef8-93fa54e00431)
