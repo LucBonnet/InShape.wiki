@@ -17,3 +17,10 @@
 ![Descrição Tarefas To Be drawio](https://github.com/LucBonnet/InShape/assets/36719698/a3aaa668-4b58-447d-bbde-f42b3887a62c)
 
 ![Descrição Tarefas To Be drawio](https://github.com/LucBonnet/InShape/assets/125418231/96d1b01e-4181-4475-8754-025dfa37b75d)
+
+![DescriçãoTarefasToBeAgendamento drawio](https://github.com/LucBonnet/InShape/assets/36719698/67b4bfe5-dd41-4028-bf6b-848d6b1fcf67)
+
+![DescriçãoTarefasToBeAgendaPersonal drawio](https://github.com/LucBonnet/InShape/assets/36719698/67b3a8e3-df9b-4436-b587-45efc9c9de62)
+
+![DescriçãoTarefasToBeAgendaNutricionista drawio](https://github.com/LucBonnet/InShape/assets/36719698/fb1ca727-9170-41ef-aae4-449e94d9331e)
+
