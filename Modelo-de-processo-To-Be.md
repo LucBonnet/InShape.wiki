@@ -12,7 +12,7 @@
 
 ## Detalhamento das Tarefas To Be
 
-![image](https://github.com/LucBonnet/InShape/assets/121246731/593c4619-8268-40ec-97b2-745ee1d79d24)
+![DescriçãoTarefasToBe (1) drawio](https://github.com/LucBonnet/InShape/assets/121246731/fe1af9ea-eb52-4536-9279-1b274d0090c6)
 
 ![Descrição Tarefas To Be drawio](https://github.com/LucBonnet/InShape/assets/36719698/a3aaa668-4b58-447d-bbde-f42b3887a62c)
 
