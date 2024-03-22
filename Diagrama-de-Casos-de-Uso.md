@@ -2,8 +2,17 @@
 
 ## Especificação dos casos de uso
 
+### UC01 - Consultar dieta
+
+![EspecUC01](https://github.com/LucBonnet/InShape/assets/36719698/cbb68955-763f-4696-acc4-307c0b54e874)
+
 ### UC02 - Selecionar produtos da dieta
+
 ![EspecificaçãoCasoDeUsoUC02](https://github.com/LucBonnet/InShape/assets/121246731/d18f1f3b-89d9-4729-950c-b68406cc08ca)
+
+### UC03 - Solicitar dieta
+
+![EspecUC03](https://github.com/LucBonnet/InShape/assets/36719698/55dcb36d-63d1-4cb4-896d-f827724f4c51)
 
 ### UC04 - Consultar plano de exercícios
 
@@ -17,11 +26,14 @@
 
 ![EspecUC06](https://github.com/LucBonnet/InShape/assets/36719698/fdfae127-dc48-4a88-aa52-b70eff534468)
 
-### UC08 - Consultar agenda
+### UC07 - Consultar agenda
 
-![EspecUC08](https://github.com/LucBonnet/InShape/assets/36719698/89850dd5-2e7a-4356-913a-0a84fdbbb690)
+![EspecUC07](https://github.com/LucBonnet/InShape/assets/36719698/175a8442-3cb5-4d4d-8724-8f050b07b8f3)
 
-### UC09 - Criar plano de exercícios
+### UC08 - Criar plano de exercícios
 
-![EspecUC09](https://github.com/LucBonnet/InShape/assets/36719698/18cc2afc-cdb9-4eb0-a8c1-5da12b3936df)
+![EspecUC08](https://github.com/LucBonnet/InShape/assets/36719698/10c67118-122d-43db-9a07-ee89e59a34b5)
 
+### UC09 - Criar dieta
+
+![EspecUC09](https://github.com/LucBonnet/InShape/assets/36719698/a162b75a-020e-43f0-839d-293e7a443a57)
