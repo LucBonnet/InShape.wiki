@@ -18,7 +18,7 @@
 
 ![Descrição Tarefas To Be drawio](https://github.com/LucBonnet/InShape/assets/125418231/96d1b01e-4181-4475-8754-025dfa37b75d)
 
-![DescriçãoTarefasToBeAgendamento drawio](https://github.com/LucBonnet/InShape/assets/36719698/67b4bfe5-dd41-4028-bf6b-848d6b1fcf67)
+![DescriçãoTarefasToBeAgendamento](https://github.com/LucBonnet/InShape/assets/36719698/542fbe37-701d-4375-ab52-a4599fc6b1d6)
 
 ![DescriçãoTarefasToBeAgendaPersonal drawio](https://github.com/LucBonnet/InShape/assets/36719698/67b3a8e3-df9b-4436-b587-45efc9c9de62)
 
