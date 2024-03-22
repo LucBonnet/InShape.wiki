@@ -2,6 +2,9 @@
 
 ## Especificação dos casos de uso
 
+### UC02 - Selecionar produtos da dieta
+![EspecificaçãoCasoDeUsoUC02](https://github.com/LucBonnet/InShape/assets/121246731/d18f1f3b-89d9-4729-950c-b68406cc08ca)
+
 ### UC04 - Consultar plano de exercícios
 
 ![EspecUC04](https://github.com/LucBonnet/InShape/assets/36719698/ba1620dd-2a05-4dd0-ad5e-00feba001edb)
