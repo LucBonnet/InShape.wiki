@@ -1,13 +1,13 @@
-- Modelo Processo de Negócio As Is
+- [Modelo Processo de Negócio As Is](https://github.com/LucBonnet/InShape/wiki/Modelo-de-processo-As-Is)
   - **Objetivo:** Descrever como o processo é feito antes do sistema, mostrando os problemas a serem resolvidos
   - **Autor:** Toda a equipe
-- Modelo Processo de Negócio To Be
+- [Modelo Processo de Negócio To Be](https://github.com/LucBonnet/InShape/wiki/Modelo-de-processo-To-Be)
   - **Objetivo:** Demonstrar o fluxo de solução proposta pelo sistema
   - **Autor:** Toda a equipe
-- Diagrama de Casos de Uso
+- [Diagrama de Casos de Uso](https://github.com/LucBonnet/InShape/wiki/Diagrama-de-Casos-de-Uso)
   - **Objetivo:** Descrever as relações entre os atores do sistema com as funcionalidades
   - **Autor:** Jean-Luc e Victor
-- Modelo de Processo Canvas
+- [Modelo de Processo Canvas](https://github.com/LucBonnet/InShape/wiki/Modelo-de-Processo-Canvas)
   - **Objetivo:** Descrição geral do projeto
   - **Autor:** Toda a equipe
 - Requisitos
