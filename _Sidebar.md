@@ -10,3 +10,4 @@
     - #### [ICS - itens de configuração de software](https://github.com/LucBonnet/InShape/wiki/ICS-%E2%80%90-Itens-de-configura%C3%A7%C3%A3o-de-software)
     - #### [Processo de alterações](https://github.com/LucBonnet/InShape/wiki/Processo-de-altera%C3%A7%C3%B5es)
     - #### [Processo de controle de versão](https://github.com/LucBonnet/InShape/wiki/Processo-de-controle-de-vers%C3%A3o)
+  - ### [[Escopo]]
