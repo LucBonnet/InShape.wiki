@@ -13,6 +13,17 @@
 
 ## Critérios de aceite
 
-| ID | Descrição de Histórias | Funcionalidades |
+## Backlog inicial do projeto
+
+| ID | Funcionalidades | Prioridade |
 | - | - | - |
-|   |   |   |
+| H01 | Consultar dieta | Media |
+| H02 | Selecionar produtos da dieta | Baixa |
+| H03 | Solicitar dieta | ALta |
+| H04 | Consultar plano de exercícios | Media |
+| H05 | Solicitar plano de exercícios | Alta |
+| H06 | Agendar consulta | Alta |
+| H07 | Consultar agenda | Media |
+| H08 | Consultar agenda | Media |
+| H09 | Criar plano de exercícios | Alta |
+| H10 | Criar dieta | Alta |
