@@ -55,13 +55,13 @@
 
 | ID | Funcionalidades | Prioridade |
 | - | - | - |
-| H01 | Consultar dieta | Media |
+| H01 | Consultar dieta | Média |
 | H02 | Selecionar produtos da dieta | Baixa |
 | H03 | Solicitar dieta | Alta |
-| H04 | Consultar plano de exercícios | Media |
+| H04 | Consultar plano de exercícios | Média |
 | H05 | Solicitar plano de exercícios | Alta |
 | H06 | Agendar consulta | Alta |
-| H07 | Consultar agenda | Media |
-| H08 | Consultar agenda | Media |
+| H07 | Consultar agenda | Média |
+| H08 | Consultar agenda | Média |
 | H09 | Criar plano de exercícios | Alta |
 | H10 | Criar dieta | Alta |
