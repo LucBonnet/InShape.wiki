@@ -13,6 +13,44 @@
 
 ## Critérios de aceite
 
+### H01:
+* O aluno não pode consultar a dieta se não tiver solicitado uma.
+* O sistema encontrando a dieta do aluno deve exibi-la para ele.
+* O sistema não encontrando a dieta, deve indicar que o aluno ainda não contem uma dieta.
+
+### H02:
+* O aluno não pode selecionar os produtos da dieta se não tiver uma dieta.
+* O sistema deve redirecionar o aluno para o sistema do mercado com os produtos selecionados.
+
+### H03: 
+* O aluno não pode solicitar uma dieta se não enviar suas informações e preferências.
+
+### H04:
+* O aluno não pode consultar o plano de exercícios se não tiver solicitado um.
+* O sistema encontrando o plano de exercícios do aluno deve exibi-lo para ele.
+* O sistema não encontrando o plano de exercícios, deve indicar que o aluno ainda não contem um plano de exercícios.
+
+### H05: 
+* O aluno não pode solicitar um plano de exercícios se não enviar suas informações e preferências.
+
+### H06:
+* O aluno não pode agendar uma consulta se não selecionar o profissional desejado.
+* O sistema encontrando o profissional deve disponibilizar os dias e horários disponíveis para a consulta.
+
+### H07:
+* O sistema encontrando o nutricionista deve disponibilizar sua agenda.
+
+### H08:
+* O sistema encontrando o personal trainer deve disponibilizar sua agenda.
+
+### H09:
+* O personal trainer não pode criar um plano de exercícios caso não seja solicitado pelo aluno.
+* O sistema recebendo o plano de exercícios do personal trainer deve disponibiliza-lo para o aluno.
+
+### H10:
+* O nutricionista não pode criar uma dieta caso não seja solicitada pelo aluno.
+* O sistema recebendo a dieta do nutricionista deve disponibiliza-la para o aluno.
+
 ## Backlog inicial do projeto
 
 | ID | Funcionalidades | Prioridade |
