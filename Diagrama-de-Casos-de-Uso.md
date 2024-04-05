@@ -249,7 +249,7 @@
     </td>
   </tr>
   <tr>
-    <th align="left">Fluxo Alternativo: <br/>Aluno não possui um plano de exercícios</th>
+    <th align="left">Fluxo Alternativo: <br/>O Aluno escolhe marcar consulta com o Personal Trainer</th>
     <td>Após a etapa 2 do fluxo o principal:<br/>
       3. O Aluno escolhe o Personal Trainer desejado.<br/>
       4. O sistema exibe as datas disponíveis para consulta.<br/>
