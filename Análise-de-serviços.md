@@ -15,6 +15,11 @@ To be
 - Obter plano de exercícios
 
 Casos de uso
+
+UC02
+- Exibir lista da dieta
+- Redirecionar para o sistema do supermercado
+
 UC03
 - Exibir formulário
 - Cadastrar dieta
