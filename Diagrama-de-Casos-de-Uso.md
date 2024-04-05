@@ -119,7 +119,7 @@
       1. O Aluno seleciona a opção solicitar dieta.<br/>
       2. O sistema exibe um formulário para a coleta de preferências do Aluno.<br/>
       3. O Aluno preenche o formulário.<br/>
-      4. O sistema cadastra a dieta.<br/>
+      4. O sistema cadastra a solicitação da dieta.<br/>
     </td>
   </tr>
 </table>
@@ -203,7 +203,7 @@
       1. O Aluno seleciona a opção solicitar plano de exercícios.<br/>
       2. O sistema exibe um formulário para a coleta de preferências do Aluno.<br/>
       3. O Aluno preenche o formulário.<br/>
-      4. O sistema cadastra o plano de exercícios.<br/>
+      4. O sistema cadastra a solicitação do plano de exercícios.<br/>
     </td>
   </tr>
 </table>
