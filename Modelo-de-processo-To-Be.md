@@ -2,25 +2,368 @@
 
 ![Modelo de Processos To Be da solicitação da Dieta](https://github.com/LucBonnet/InShape/assets/36719698/7717d5a5-8576-45fc-b87c-b86dd868bbc7)
 
+## Solicitar dieta
+<table>
+  <tr>
+    <th align="left">Nome: </th>
+    <td>Solicitar dieta</td>
+  </tr>
+  <tr>
+    <th align="left">Dados de entrada: </th>
+    <td>Informações do Aluno</td>
+  </tr>
+  <tr>
+    <th align="left">Detalhamento: </th>
+    <td>
+      O aluno solicita uma dieta.<br/>
+      O sistema cadastra a solicitação da dieta.<br/>
+    </td>
+  </tr>
+  <tr>
+    <th align="left">Dados de saída:</th>
+    <td></td>
+  </tr>
+</table>
+
+<br/>
+
+## Consultar solicitações de dieta
+
+<table>
+  <tr>
+    <th align="left">Nome: </th>
+    <td>Consultar solicitações de dieta</td>
+  </tr>
+  <tr>
+    <th align="left">Dados de entrada: </th>
+    <td>Informações do Nutricionista</td>
+  </tr>
+  <tr>
+    <th align="left">Detalhamento: </th>
+    <td>
+      O nutricionista consulta as solicitações de dieta.<br/>
+      O sistema retorna as solicitações de dieta.<br/>
+    </td>
+  </tr>
+  <tr>
+    <th align="left">Dados de saída:</th>
+    <td>Solicitações de dieta</td>
+  </tr>
+</table>
+
+<br/>
+
+## Cadastrar dieta
+
+<table>
+  <tr>
+    <th align="left">Nome: </th>
+    <td>Cadastrar dieta</td>
+  </tr>
+  <tr>
+    <th align="left">Dados de entrada: </th>
+    <td>
+     Informações da dieta<br/>
+     Nome do Aluno<br/>
+    </td>
+  </tr>
+  <tr>
+    <th align="left">Detalhamento: </th>
+    <td>
+      O nutricionista insere a dieta.<br/>
+      O sistema cria uma dieta para o aluno.<br/>
+    </td>
+  </tr>
+  <tr>
+    <th align="left">Dados de saída:</th>
+    <td></td>
+  </tr>
+</table>
+
+<br/>
+
+## Consultar dieta
+
+<table>
+  <tr>
+    <th align="left">Nome: </th>
+    <td>Consultar dieta</td>
+  </tr>
+  <tr>
+    <th align="left">Dados de entrada: </th>
+    <td>
+     Informações do Aluno
+    </td>
+  </tr>
+  <tr>
+    <th align="left">Detalhamento: </th>
+    <td>
+      O aluno consulta a dieta.<br/>
+      O sistema envia as informações da dieta.<br/>
+    </td>
+  </tr>
+  <tr>
+    <th align="left">Dados de saída:</th>
+    <td>Informações da dieta</td>
+  </tr>
+</table>
+
+<br/>
+
+## Selecionar produtos da dieta
+
+<table>
+  <tr>
+    <th align="left">Nome: </th>
+    <td>Selecionar produtos da dieta</td>
+  </tr>
+  <tr>
+    <th align="left">Dados de entrada: </th>
+    <td>
+     Produtos
+    </td>
+  </tr>
+  <tr>
+    <th align="left">Detalhamento: </th>
+    <td>
+      O aluno seleciona os produtos que deseja comprar.<br/>
+      O sistema cria um carrinho de compras.<br/>
+      O sistema envia o carrinho de compras para o sistema do supermercado.<br/>
+    </td>
+  </tr>
+  <tr>
+    <th align="left">Dados de saída:</th>
+    <td></td>
+  </tr>
+</table>
+
+<br/>
+
 # Solicitação do Plano de Exercícios
 
-![Modelo de Processos To Be da solicitação do Plano de Exercícios](https://github.com/LucBonnet/InShape/assets/125418231/e4c51004-e764-4c98-bdff-245801867a79)
+![Modelo de Processos To Be da solicitação do Plano de Exercícios](https://github.com/LucBonnet/InShape/assets/36719698/d386ae70-8466-4489-8b68-dcf16d667d07)
+
+## Solicitar plano de exercícios
+<table>
+  <tr>
+    <th align="left">Nome: </th>
+    <td>Solicitar plano de exercícios</td>
+  </tr>
+  <tr>
+    <th align="left">Dados de entrada: </th>
+    <td>Informações do Aluno</td>
+  </tr>
+  <tr>
+    <th align="left">Detalhamento: </th>
+    <td>
+      O aluno solicita uma plano de exercícios.<br/>
+      O sistema cadastra a solicitação de plano de exercícios.<br/>
+    </td>
+  </tr>
+  <tr>
+    <th align="left">Dados de saída:</th>
+    <td></td>
+  </tr>
+</table>
+
+<br/>
+
+## Consultar solicitações de plano de exercícios
+
+<table>
+  <tr>
+    <th align="left">Nome: </th>
+    <td>Consultar solicitações de dieta</td>
+  </tr>
+  <tr>
+    <th align="left">Dados de entrada: </th>
+    <td>Informações do Personal Trainer</td>
+  </tr>
+  <tr>
+    <th align="left">Detalhamento: </th>
+    <td>
+      O personal trainer consulta as solicitações de plano de exercícios.<br/>
+      O sistema retorna as solicitações de plano de exercícios.<br/>
+    </td>
+  </tr>
+  <tr>
+    <th align="left">Dados de saída:</th>
+    <td>Solicitações de plano de exercícios</td>
+  </tr>
+</table>
+
+<br/>
+
+## Cadastrar plano de exercícios
+
+<table>
+  <tr>
+    <th align="left">Nome: </th>
+    <td>Cadastrar plano de exercícios</td>
+  </tr>
+  <tr>
+    <th align="left">Dados de entrada: </th>
+    <td>
+     Informações do plano de exercícios
+    </td>
+  </tr>
+  <tr>
+    <th align="left">Detalhamento: </th>
+    <td>
+      O personal trainer insere o plano de exercícios.<br/>
+      O sistema cria um plano de exercícios para o aluno.<br/>
+    </td>
+  </tr>
+  <tr>
+    <th align="left">Dados de saída:</th>
+    <td></td>
+  </tr>
+</table>
+
+<br/>
+
+## Consultar plano de exercícios
+
+<table>
+  <tr>
+    <th align="left">Nome: </th>
+    <td>Consultar plano de exercícios</td>
+  </tr>
+  <tr>
+    <th align="left">Dados de entrada: </th>
+    <td>
+     Informações do Aluno
+    </td>
+  </tr>
+  <tr>
+    <th align="left">Detalhamento: </th>
+    <td>
+      O aluno consulta o plano de exercícios.<br/>
+      O sistema envia as informações do plano de exercícios.<br/>
+    </td>
+  </tr>
+  <tr>
+    <th align="left">Dados de saída:</th>
+    <td>Informações do plano de exercícios</td>
+  </tr>
+</table>
+
+<br/>
 
 # Agendamento com profissionais da academia
 
 ![Agendamento com profissionais da academia](https://github.com/LucBonnet/InShape/assets/121246731/f8034c57-c801-4c86-ae97-17e59bd81be2)
 
-## Detalhamento das Tarefas To Be
+## Verificar agenda do profissional
 
-![DescriçãoTarefasToBe (1) drawio](https://github.com/LucBonnet/InShape/assets/121246731/fe1af9ea-eb52-4536-9279-1b274d0090c6)
+<table>
+  <tr>
+    <th align="left">Nome: </th>
+    <td>Verificar agenda do profissional</td>
+  </tr>
+  <tr>
+    <th align="left">Dados de entrada: </th>
+    <td>Nome do profissional</td>
+  </tr>
+  <tr>
+    <th align="left">Detalhamento: </th>
+    <td>
+      O aluno solicita uma consulta.<br/>
+      O aluno informa o nome do profissional para consulta.<br/>
+      O sistema retorna as data disponíveis.<br/>
+    </td>
+  </tr>
+  <tr>
+    <th align="left">Dados de saída:</th>
+    <td>Datas disponíveis</td>
+  </tr>
+</table>
 
-![Descrição Tarefas To Be drawio](https://github.com/LucBonnet/InShape/assets/36719698/a3aaa668-4b58-447d-bbde-f42b3887a62c)
+<br/>
 
-![Descrição Tarefas To Be drawio](https://github.com/LucBonnet/InShape/assets/125418231/96d1b01e-4181-4475-8754-025dfa37b75d)
 
-![DescriçãoTarefasToBeAgendamento](https://github.com/LucBonnet/InShape/assets/36719698/542fbe37-701d-4375-ab52-a4599fc6b1d6)
+## Agendar consulta
 
-![DescriçãoTarefasToBeAgendaPersonal drawio](https://github.com/LucBonnet/InShape/assets/36719698/67b3a8e3-df9b-4436-b587-45efc9c9de62)
+<table>
+  <tr>
+    <th align="left">Nome: </th>
+    <td>Agendar consulta</td>
+  </tr>
+  <tr>
+    <th align="left">Dados de entrada: </th>
+    <td></td>
+  </tr>
+  <tr>
+    <th align="left">Detalhamento: </th>
+    <td>
+      O aluno escolhe uma data.<br/>
+      O sistema marca a consulta.<br/>
+    </td>
+  </tr>
+  <tr>
+    <th align="left">Dados de saída:</th>
+    <td></td>
+  </tr>
+</table>
 
-![DescriçãoTarefasToBeAgendaNutricionista drawio](https://github.com/LucBonnet/InShape/assets/36719698/fb1ca727-9170-41ef-aae4-449e94d9331e)
+<br/>
+
+## Obter agenda personal trainer
+
+<table>
+  <tr>
+    <th align="left">Nome: </th>
+    <td>Obter agenda personal trainer</td>
+  </tr>
+  <tr>
+    <th align="left">Dados de entrada: </th>
+    <td>Nome do personal trainer</td>
+  </tr>
+  <tr>
+    <th align="left">Detalhamento: </th>
+    <td>
+      O personal trainer escolhe consultar a sua agenda.<br/>
+      O personal trainer envia seu nome para o sistema analisar.<br/>
+      O sistema recebe os dados e procura na agenda.<br/>
+      O sistema retorna a agenda.<br/>
+    </td>
+  </tr>
+  <tr>
+    <th align="left">Dados de saída:</th>
+    <td>Agenda do personal trainer</td>
+  </tr>
+</table>
+
+<br/>
+
+## Obter agenda nutricionista
+<table>
+  <tr>
+    <th align="left">Nome: </th>
+    <td>Obter agenda nutricionista</td>
+  </tr>
+  <tr>
+    <th align="left">Dados de entrada: </th>
+    <td>Nome do nutricionista</td>
+  </tr>
+  <tr>
+    <th align="left">Detalhamento: </th>
+    <td>
+      O nutricionista escolhe consultar a sua agenda.<br/>
+      O nutricionista envia seu nome para o sistema analisar.<br/>
+      O sistema recebe os dados e procura na agenda.<br/>
+      O sistema retorna a agenda.<br/>
+    </td>
+  </tr>
+  <tr>
+    <th align="left">Dados de saída:</th>
+    <td>Agenda do nutricionista</td>
+  </tr>
+</table>
+
+<br/>
+
+
+
+
 
