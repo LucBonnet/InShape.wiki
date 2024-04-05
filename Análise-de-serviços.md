@@ -16,16 +16,16 @@ To be
 
 Casos de uso
 UC03
--Exibir formulário
--Cadastrar dieta
+- Exibir formulário
+- Cadastrar dieta
 
 UC05
--Cadastrar plano de exercícios
+- Cadastrar plano de exercícios
 
 UC08
--Exibir as solicitações pendentes
--Exibir as informações da solicitação
--Cadastrar o plano de exercícios
+- Exibir as solicitações pendentes
+- Exibir as informações da solicitação
+- Cadastrar o plano de exercícios
 
 UC09
 - Cadastrar a dieta
