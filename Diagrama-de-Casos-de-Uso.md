@@ -1,4 +1,4 @@
-![Diagrama de casos de uso](https://github.com/LucBonnet/InShape/assets/36719698/e607dc14-55e2-4b62-8252-62e8b6916f17)
+![Diagrama de casos de uso](https://github.com/LucBonnet/InShape/assets/36719698/8db98e40-8eaa-4962-bc3a-4ea37af626ac)
 
 ## Especificação dos casos de uso
 
