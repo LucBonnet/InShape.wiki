@@ -34,7 +34,7 @@
   <tr>
     <th align="left">Entidades:</th>
     <td>
-    Média
+    Simples
     </td>
     <td>
     1 entidade - Dieta
@@ -104,7 +104,7 @@
   <tr>
     <th align="left">Entidades:</th>
     <td>
-    Média
+    Simples
     </td>
     <td>
     1 entidade - Dieta
@@ -173,7 +173,7 @@
   <tr>
     <th align="left">Entidades:</th>
     <td>
-    Média
+    Simples
     </td>
     <td>
     1 entidade - Solicitação
@@ -242,7 +242,7 @@
   <tr>
     <th align="left">Entidades:</th>
     <td>
-    Média
+    Simples
     </td>
     <td>
     1 entidade - Plano de exercícios
@@ -311,7 +311,7 @@
   <tr>
     <th align="left">Entidades:</th>
     <td>
-    Média
+    Simples
     </td>
     <td>
     1 entidade - Solicitação
@@ -517,7 +517,7 @@
   <tr>
     <th align="left">Entidades:</th>
     <td>
-    Média
+    Simples
     </td>
     <td>
     1 entidade - Plano de exercícios
@@ -586,7 +586,7 @@
   <tr>
     <th align="left">Entidades:</th>
     <td>
-    Média
+    Simples
     </td>
     <td>
     1 entidade - Dieta
