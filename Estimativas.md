@@ -635,7 +635,7 @@
     <th align="left">PUC</th>
   </tr>
   <tr>
-    <th align="left">#UC01</th>
+    <th align="left">UC01</th>
     <td>3</th>
     <td>1</th>
     <td>1</th>
@@ -647,7 +647,7 @@
     <td>3,8</th>
   </tr>
   <tr>
-    <th align="left">#UC02</th>
+    <th align="left">UC02</th>
     <td>4</th>
     <td>1</th>
     <td>1</th>
@@ -659,7 +659,7 @@
     <td>4,5</th>
   </tr>
   <tr>
-    <th align="left">#UC03</th>
+    <th align="left">UC03</th>
     <td>3</th>
     <td>1</th>
     <td>1</th>
@@ -671,7 +671,7 @@
     <td>4,5</th>
   </tr>
   <tr>
-    <th align="left">#UC04</th>
+    <th align="left">UC04</th>
     <td>3</th>
     <td>1</th>
     <td>1</th>
@@ -683,7 +683,7 @@
     <td>3,8</th>
   </tr>
   <tr>
-    <th align="left">#UC05</th>
+    <th align="left">UC05</th>
     <td>3</th>
     <td>1</th>
     <td>1</th>
@@ -695,7 +695,7 @@
     <td>4,5</th>
   </tr>
   <tr>
-    <th align="left">#UC06</th>
+    <th align="left">UC06</th>
     <td>3</th>
     <td>1</th>
     <td>3</th>
@@ -707,7 +707,7 @@
     <td>5,75</th>
   </tr>
   <tr>
-    <th align="left">#UC07</th>
+    <th align="left">UC07</th>
     <td>3</th>
     <td>1</th>
     <td>2</th>
@@ -719,7 +719,7 @@
     <td>4,5</th>
   </tr>
   <tr>
-    <th align="left">#UC08</th>
+    <th align="left">UC08</th>
     <td>3</th>
     <td>1</th>
     <td>1</th>
@@ -731,7 +731,7 @@
     <td>4,5</th>
   </tr>
   <tr>
-    <th align="left">#UC09</th>
+    <th align="left">UC09</th>
     <td>3</th>
     <td>1</th>
     <td>1</th>
@@ -756,8 +756,12 @@
     </td>
   </tr>
 </table>
+<br/>
 
-Esforço: 20 horas * 40,35 (PUC) = 807 horas
-Prazo: 807 / (4 (Tamanho da equipe) * 8 (horas/dia)) = 26 dias de trabalho
-Custo: 807 * 70 = R$56.490,00
+## Esforço: 
+20 horas * 40,35 (PUC) = 807 horas <br/>
+## Prazo: 
+807 / (4 (Tamanho da equipe) * 8 (horas/dia)) = 26 dias de trabalho <br/>
+## Custo: 
+807 * 70 = R$56.490,00 <br/>
 
