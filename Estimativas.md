@@ -37,10 +37,10 @@
     Média
     </td>
     <td>
-    2 entidades - Aluno, Dieta
+    1 entidade - Dieta
     </td>
     <td>
-    2
+    1
     </td>
   </tr>
   <tr>
@@ -60,7 +60,7 @@
     Total:
     </th>
     <td>
-    7
+    6
     </td>
   </tr>
 </table>
@@ -107,10 +107,10 @@
     Média
     </td>
     <td>
-    2 entidades - Aluno, Dieta
+    1 entidade - Dieta
     </td>
     <td>
-    2
+    1
     </td>
   </tr>
   <tr>
@@ -130,7 +130,7 @@
     Total:
     </th>
     <td>
-    8
+    7
     </td>
   </tr>
 </table>
@@ -176,10 +176,10 @@
     Média
     </td>
     <td>
-    2 entidades - Aluno, Dieta
+    1 entidade - Solicitação
     </td>
     <td>
-    2
+    1
     </td>
   </tr>
   <tr>
@@ -199,7 +199,7 @@
     Total:
     </th>
     <td>
-    8
+    7
     </td>
   </tr>
 </table>
@@ -245,10 +245,10 @@
     Média
     </td>
     <td>
-    2 entidades - Aluno, Plano de exercicios
+    1 entidade - Plano de exercícios
     </td>
     <td>
-    2
+    1
     </td>
   </tr>
   <tr>
@@ -268,7 +268,7 @@
     Total:
     </th>
     <td>
-    7
+    6
     </td>
   </tr>
 </table>
@@ -314,10 +314,10 @@
     Média
     </td>
     <td>
-    2 entidades - Aluno, Plano de exercícios
+    1 entidade - Solicitação
     </td>
     <td>
-    2
+    1
     </td>
   </tr>
   <tr>
@@ -337,7 +337,7 @@
     Total:
     </th>
     <td>
-    8
+    7
     </td>
   </tr>
 </table>
@@ -451,7 +451,7 @@
     Média
     </td>
     <td>
-    3 entidades - Nutricionista, Personal Trainer, Agenda
+    3 entidades - Nutricionista, Personal Trainer, Consulta
     </td>
     <td>
     2
@@ -520,10 +520,10 @@
     Média
     </td>
     <td>
-    2 entidades - Personal Trainer, Plano de exercícios
+    1 entidade - Plano de exercícios
     </td>
     <td>
-    2
+    1
     </td>
   </tr>
   <tr>
@@ -543,7 +543,7 @@
     Total:
     </th>
     <td>
-    8
+    7
     </td>
   </tr>
 </table>
@@ -589,10 +589,10 @@
     Média
     </td>
     <td>
-    2 entidades - Nutricionista, Dieta
+    1 entidade - Dieta
     </td>
     <td>
-    2
+    1
     </td>
   </tr>
   <tr>
@@ -612,9 +612,15 @@
     Total:
     </th>
     <td>
-    8
+    7
     </td>
   </tr>
 </table>
 
 <br/>
+
+# Estimativa baseada em Pontos de UC
+
+<table>
+
+</table>
