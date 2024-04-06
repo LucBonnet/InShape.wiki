@@ -12,3 +12,4 @@
     - #### [Processo de alterações](https://github.com/LucBonnet/InShape/wiki/Processo-de-altera%C3%A7%C3%B5es)
     - #### [Processo de controle de versão](https://github.com/LucBonnet/InShape/wiki/Processo-de-controle-de-vers%C3%A3o)
   - ### [[Escopo]]
+  - ### [[Estimativas]]
