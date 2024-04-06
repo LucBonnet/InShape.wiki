@@ -758,4 +758,6 @@
 </table>
 
 Esforço: 20 horas * 40,35 (PUC) = 807 horas
+Prazo: 807 / (4 (Tamanho da equipe) * 8 (horas/dia)) = 26 dias de trabalho
+Custo: 807 * 70 = R$56.490,00
 
