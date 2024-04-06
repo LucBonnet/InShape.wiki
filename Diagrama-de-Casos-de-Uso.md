@@ -59,7 +59,7 @@
   </tr>
   <tr>
     <th align="left">Atores</th>
-    <td>Aluno</td>
+    <td>Aluno, Supermercado</td>
   </tr>
   <tr>
     <th align="left">Prioridade</th>
@@ -79,7 +79,7 @@
       1. O Aluno seleciona a opção comprar itens da dieta.<br/>
       2. O sistema exibe uma lista com os itens da dieta do Aluno.<br/>
       3. O Aluno seleciona os itens que deseja comprar.<br/>
-      4. O sistema redireciona para o sistema do supermercado, montando um carrinho de compras com os itens selecionados.<br/>
+      4. O sistema envia os dados para o sistema do supermercado, montando um carrinho de compras com os itens selecionados.<br/>
     </td>
   </tr>
 </table>
