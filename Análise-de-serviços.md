@@ -54,3 +54,81 @@
 - Cadastrar a dieta
 
 # Lista de operações candidatas:
+
+- Inserir dieta
+- Consultar dieta
+
+- Redirecionar para o sistema do supermercado
+- Criar carrinho de compras
+
+- Obter datas disponíveis do profissional
+- Cadastrar consulta
+- Consultar agenda
+
+- Inserir plano de exercícios
+- Consultar plano de exercícios
+
+- Cadastrar solicitação
+- Consultar solicitações
+- Exibir as solicitações pendentes
+
+# Serviços
+
+## Entidades:
+
+| Solicitação |
+|-|
+| Cadastrar solicitação de dieta |
+| Consultar solicitações de dieta |
+| Cadastrar solicitações de plano de exercícios |
+| Consultar solicitações de plano de exercícios |
+| Exibir as informações da solicitação |
+| Exibir as solicitações pendentes | 
+
+| Dieta |
+|-|
+| Inserir dieta |
+| Exibir lista de produtos da dieta |
+| Consultar dieta |
+
+| Plano de Exercícios |
+|-|
+| Inserir plano de exercícios |
+| Consultar plano de exercícios |
+
+| Consulta |
+|-|
+| Cadastrar consulta | 
+| Obter consulta |
+
+| Aluno |
+|-|
+| Cadastrar aluno |
+| Consultar aluno |
+
+| Nutricionista |
+|-|
+| Cadastrar nutricionista | 
+| Consultar nutricionista |
+| Consultar datas disponíveis |
+
+| Personal Trainer |
+|-|
+| Cadastrar personal trainer | 
+| Consultar personal trainer | 
+| Consultar datas disponíveis | 
+
+## Tarefas:
+
+| Gerar compra de produtos |
+|-|
+| Redirecionar para o sistema do supermercado |
+
+## Utilitários:
+
+| Validar informações |
+|-|
+| Validar as informações do nutricionista |
+| Validar as informações do personal trainer |
+| Validar as informações do aluno |
+
