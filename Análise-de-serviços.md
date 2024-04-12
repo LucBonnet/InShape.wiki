@@ -132,3 +132,131 @@
 | Validar as informações do personal trainer |
 | Validar as informações do aluno |
 
+# Análise de gaps
+
+<table>
+<tr>
+<th>Serviço</th>
+<th>Tipo</th>
+<th>Operação</th>
+<th>Cenário de reuso</th>
+</tr>
+
+<tr>
+<td>Solicitação</td>
+<td>Entidade</td>
+<td>
++ Cadastrar solicitação de dieta <br/>
++ Consultar solicitações de dieta <br/>
++ Cadastrar solicitações de plano de exercícios <br/>
++ Consultar solicitações de plano de exercícios <br/>
++ Exibir as informações da solicitação <br/>
++ Exibir as solicitações pendentes <br/>
+</td>
+<td>
+Implementar
+</td>
+</tr>
+
+<tr>
+<td>Dieta</td>
+<td>Entidade</td>
+<td>
++ Inserir dieta <br/>
++ Exibir lista de produtos da dieta <br/>
++ Consultar dieta <br/>
+</td>
+<td>
+Implementar
+</td>
+</tr>
+
+<tr>
+<td>Plano de Exercícios</td>
+<td>Entidade</td>
+<td>
++ Inserir plano de exercícios <br/>
++ Consultar plano de exercícios <br/>
+</td>
+<td>
+Implementar
+</td>
+</tr>
+
+<tr>
+<td>Consulta</td>
+<td>Entidade</td>
+<td>
++ Cadastrar consulta <br/>
++ Obter consulta <br/>
+</td>
+<td>
+Implementar
+</td>
+</tr>
+
+<tr>
+<td>Aluno</td>
+<td>Entidade</td>
+<td>
++ Cadastrar aluno <br/>
++ Consultar aluno <br/>
+</td>
+<td>
+Implementar
+</td>
+</tr>
+
+<tr>
+<td>Nutricionista</td>
+<td>Entidade</td>
+<td>
++ Cadastrar nutricionista <br/> 
++ Consultar nutricionista <br/>
++ Consultar datas disponíveis <br/>
+</td>
+<td>
+Implementar
+</td>
+</tr>
+
+<tr>
+<td>Personal Trainer</td>
+<td>Entidade</td>
+<td>
++ Cadastrar personal trainer <br/> 
++ Consultar personal trainer <br/>
++ Consultar datas disponíveis <br/>
+</td>
+<td>
+Implementar
+</td>
+</tr>
+
+<tr>
+<td>Gerar compra de produtos</td>
+<td>Tarefa</td>
+<td>
++ Redirecionar para o sistema do supermercado <br/> 
+</td>
+<td>
+Reusar
+</td>
+</tr>
+
+<tr>
+<td>Validar informações</td>
+<td>Utilitário</td>
+<td>
++ Validar as informações do nutricionista <br/> 
++ Validar as informações do personal trainer <br/> 
++ Validar as informações do aluno <br/> 
+</td>
+<td>
+Implementar
+</td>
+</tr>
+
+</table>
+
+<br/>
