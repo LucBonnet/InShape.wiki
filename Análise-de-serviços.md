@@ -74,58 +74,8 @@
 
 # Serviços
 
-## Entidades:
+![Serviços](https://github.com/LucBonnet/InShape/assets/121246731/c5684706-89fd-4dfc-a6e3-69afd3f38db5)
 
-| Solicitação |
-|-|
-| + Consultar solicitação |
-| + Cadastrar solicitação |
-| + Consultar solicitações pendentes | 
-
-| Dieta |
-|-|
-| + Inserir dieta |
-| + Exibir lista de produtos da dieta |
-| + Consultar dieta |
-
-| Plano de Exercícios |
-|-|
-| + Inserir plano de exercícios |
-| + Consultar plano de exercícios |
-
-| Consulta |
-|-|
-| + Cadastrar consulta | 
-| + Obter consulta |
-
-| Aluno |
-|-|
-| + Cadastrar aluno |
-| + Consultar aluno |
-
-| Nutricionista |
-|-|
-| + Cadastrar nutricionista | 
-| + Consultar nutricionista |
-| + Consultar datas disponíveis |
-
-| Personal Trainer |
-|-|
-| + Cadastrar personal trainer | 
-| + Consultar personal trainer | 
-| + Consultar datas disponíveis | 
-
-## Tarefas:
-
-| Gerar compra de produtos |
-|-|
-| + Redirecionar para o sistema do supermercado |
-
-## Utilitários:
-
-| Validar informações |
-|-|
-| + Validar as informações |
 
 # Análise de gaps
 
