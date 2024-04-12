@@ -125,9 +125,7 @@
 
 | Validar informações |
 |-|
-| + Validar as informações do nutricionista |
-| + Validar as informações do personal trainer |
-| + Validar as informações do aluno |
+| + Validar as informações |
 
 # Análise de gaps
 
@@ -242,9 +240,7 @@ Reusar
 <td>Validar informações</td>
 <td>Utilitário</td>
 <td>
-+ Validar as informações do nutricionista <br/> 
-+ Validar as informações do personal trainer <br/> 
-+ Validar as informações do aluno <br/> 
++ Validar as informações <br/> 
 </td>
 <td>
 Implementar
