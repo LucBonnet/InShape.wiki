@@ -78,56 +78,56 @@
 
 | Solicitação |
 |-|
-| Consultar solicitação |
-| Cadastrar solicitação |
-| Consultar solicitações pendentes | 
+| + Consultar solicitação |
+| + Cadastrar solicitação |
+| + Consultar solicitações pendentes | 
 
 | Dieta |
 |-|
-| Inserir dieta |
-| Exibir lista de produtos da dieta |
-| Consultar dieta |
+| + Inserir dieta |
+| + Exibir lista de produtos da dieta |
+| + Consultar dieta |
 
 | Plano de Exercícios |
 |-|
-| Inserir plano de exercícios |
-| Consultar plano de exercícios |
+| + Inserir plano de exercícios |
+| + Consultar plano de exercícios |
 
 | Consulta |
 |-|
-| Cadastrar consulta | 
-| Obter consulta |
+| + Cadastrar consulta | 
+| + Obter consulta |
 
 | Aluno |
 |-|
-| Cadastrar aluno |
-| Consultar aluno |
+| + Cadastrar aluno |
+| + Consultar aluno |
 
 | Nutricionista |
 |-|
-| Cadastrar nutricionista | 
-| Consultar nutricionista |
-| Consultar datas disponíveis |
+| + Cadastrar nutricionista | 
+| + Consultar nutricionista |
+| + Consultar datas disponíveis |
 
 | Personal Trainer |
 |-|
-| Cadastrar personal trainer | 
-| Consultar personal trainer | 
-| Consultar datas disponíveis | 
+| + Cadastrar personal trainer | 
+| + Consultar personal trainer | 
+| + Consultar datas disponíveis | 
 
 ## Tarefas:
 
 | Gerar compra de produtos |
 |-|
-| Redirecionar para o sistema do supermercado |
+| + Redirecionar para o sistema do supermercado |
 
 ## Utilitários:
 
 | Validar informações |
 |-|
-| Validar as informações do nutricionista |
-| Validar as informações do personal trainer |
-| Validar as informações do aluno |
+| + Validar as informações do nutricionista |
+| + Validar as informações do personal trainer |
+| + Validar as informações do aluno |
 
 # Análise de gaps
 
