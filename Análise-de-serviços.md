@@ -78,12 +78,9 @@
 
 | Solicitação |
 |-|
-| Cadastrar solicitação de dieta |
-| Consultar solicitações de dieta |
-| Cadastrar solicitações de plano de exercícios |
-| Consultar solicitações de plano de exercícios |
-| Exibir as informações da solicitação |
-| Exibir as solicitações pendentes | 
+| Consultar solicitação |
+| Cadastrar solicitação |
+| Consultar solicitações pendentes | 
 
 | Dieta |
 |-|
@@ -146,12 +143,9 @@
 <td>Solicitação</td>
 <td>Entidade</td>
 <td>
-+ Cadastrar solicitação de dieta <br/>
-+ Consultar solicitações de dieta <br/>
-+ Cadastrar solicitações de plano de exercícios <br/>
-+ Consultar solicitações de plano de exercícios <br/>
-+ Exibir as informações da solicitação <br/>
-+ Exibir as solicitações pendentes <br/>
++ Cadastrar solicitação <br/>
++ Consultar solicitação <br/>
++ Consultar solicitações pendentes <br/>
 </td>
 <td>
 Implementar
