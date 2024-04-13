@@ -8,9 +8,11 @@
 - **H06**: Como aluno, eu posso solicitar um plano de exercícios para descobrir o melhor roteiro de exercícios para mim.
 - **H07**: Como aluno, eu posso agendar uma consulta com um profissional da academia para ter um contato direto com o profissional.
 - **H08**: Como nutricionista, eu posso consultar a minha agenda para verificar meus compromissos.
-- **H09**: Como personal trainer, eu posso consultar a minha agenda para verificar meus compromissos.
-- **H10**: Como personal trainer, eu posso criar um plano de exercícios para auxiliar o aluno.
-- **H11**: Como nutricionista, eu posso criar uma dieta para auxiliar o aluno.
+- **H09**: Como nutricionista, eu posso me cadastrar para poder acessar o sistema.
+- **H10**: Como personal trainer, eu posso consultar a minha agenda para verificar meus compromissos.
+- **H11**: Como personal trainer, eu posso criar um plano de exercícios para auxiliar o aluno.
+- **H12**: Como personal trainer, eu posso me cadastrar para poder acessar o sistema.
+- **H13**: Como nutricionista, eu posso criar uma dieta para auxiliar o aluno.
 
 ## Critérios de aceite
 
@@ -45,13 +47,19 @@
 * O sistema encontrando o nutricionista deve disponibilizar sua agenda.
 
 ### H09:
-* O sistema encontrando o personal trainer deve disponibilizar sua agenda.
+* O nutricionista não pode se cadastrar se ele já estiver cadastrado.
 
 ### H10:
+* O sistema encontrando o personal trainer deve disponibilizar sua agenda.
+
+### H11:
 * O personal trainer não pode criar um plano de exercícios caso não seja solicitado pelo aluno.
 * O sistema recebendo o plano de exercícios do personal trainer deve disponibiliza-lo para o aluno.
 
-### H11:
+### H12:
+* O personal trainer não pode se cadastrar se ele já estiver cadastrado.
+
+### H13:
 * O nutricionista não pode criar uma dieta caso não seja solicitada pelo aluno.
 * O sistema recebendo a dieta do nutricionista deve disponibiliza-la para o aluno.
 
@@ -59,7 +67,7 @@
 
 | ID | Funcionalidades | Prioridade |
 | - | - | - |
-| H01 | Cadastrar aluno | Alta |
+| H01 | Cadastrar aluno | Baixa |
 | H02 | Consultar dieta | Média |
 | H03 | Selecionar produtos da dieta | Baixa |
 | H04 | Solicitar dieta | Alta |
@@ -67,6 +75,8 @@
 | H06 | Solicitar plano de exercícios | Alta |
 | H07 | Agendar consulta | Alta |
 | H08 | Consultar agenda | Média |
-| H09 | Consultar agenda | Média |
-| H10 | Criar plano de exercícios | Alta |
-| H11 | Criar dieta | Alta |
+| H09 | Cadastrar nutricionista | Baixa |
+| H10 | Consultar agenda | Média |
+| H11 | Criar plano de exercícios | Alta |
+| H12 | Cadastrar personal trainer | Baixa |
+| H13 | Criar dieta | Alta |
