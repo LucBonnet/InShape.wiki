@@ -4,10 +4,10 @@
 
 - R04 - Alterações nos processos geram um grande retrabalho por existir dois processos similares. (requisitos - projeto)
 - R05 - Retrabalhos em entregas já finalizadas impactam nas entregas futuras causando atraso. (cronograma - projeto)
-- R06 - 
+- R06 - Falta de experiência da equipe com os processos do modelo de orientação a serviços. (experiência - projeto)
 
 - R07 - Dificuldade de integração com o sistema do supermercado. (software - tecnologia)
-- R08 - Falta de experiência da equipe com o modelo de orientação a serviços. (experiência - tecnologia)
+- R08 - Falta de experiência da equipe com a implantação do modelo de orientação a serviços. (experiência - tecnologia)
 - R09 - Falta de experiência da equipe com as integrações disponibilizadas pelo sistema dos supermercados. (experiência - tecnologia)
 
 <br/>
@@ -19,9 +19,9 @@
 | R03 | A academia não ter os profissionais necessários para o projeto | Pessoas (cliente) | Definição | Média | Alto | Alta |
 | R04 | Alterações nos processos geram um grande retrabalho por existir dois processos similares | Projeto (requisitos) | Modelagem | Baixa | Médio | Baixa |
 | R05 | Retrabalhos em entregas já finalizadas impactam nas entregas futuras causando atraso | Projeto (cronograma) | Modelagem | Baixa | Médio | Baixa |
-| R06 |  |  |  |  |  |  |
+| R06 | Falta de experiência da equipe com os processos do modelo de orientação a serviços | Projeto (experiência) | Modelagem | Média | Médio | Média |
 | R07 | Dificuldade de integração com o sistema do supermercado | Tecnologia (software) | Implementação | Média | Baixo | Baixa |
-| R08 | Falta de experiência da equipe com o modelo de orientação a serviços | Tecnologia (experiência) | Modelagem | Média | Médio | Média |
+| R08 | Falta de experiência da equipe com a implantação do modelo de orientação a serviços | Tecnologia (experiência) | Modelagem | Média | Médio | Média |
 | R09 | Falta de experiência da equipe com as integrações disponibilizadas pelo sistema dos supermercados | Tecnologia (experiência) | Implementação | Média | Baixo | Baixa |
 
 ## Planos de mitigação e contingência
@@ -33,5 +33,8 @@
 - Plano de mitigação: Pesquisa prévia para identificar as academias que possuem os profissionais necessários.
 - Plano de contingência: Adicionar a possibilidade de cadastrar profissionais independentes.
 
-### R08: Falta de experiência da equipe com o modelo de orientação a serviços
-- Plano de mitigação: Treinamento constante da equipe.
+### R06: Falta de experiência da equipe com os processos do modelo de orientação a serviços
+- Plano de mitigação: Treinar a equipe focando nos processos da modelagem de orientação a serviços.
+
+### R08: Falta de experiência da equipe com a implantação do modelo de orientação a serviços
+- Plano de mitigação: Treinamento constante da equipe em como é a implementação do modelo de orientação a serviço.
