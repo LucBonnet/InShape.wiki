@@ -4,4 +4,4 @@
 
 # Diagrama de Gantt
 
-![Diagrama de Gantt](https://github.com/LucBonnet/InShape/assets/36719698/8cb43778-1134-4a66-81a7-3af70927d166)
+![Diagrama de Gantt](https://github.com/LucBonnet/InShape/assets/36719698/66ee9048-fcf2-4e9e-806e-263882b8002a)
