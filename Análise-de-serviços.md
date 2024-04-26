@@ -28,6 +28,7 @@
 ### UC02:
 - Exibir lista da dieta
 - Redirecionar para o sistema do supermercado
+- Selecionar itens da dieta para a compra
 
 ### UC03:
 - Cadastrar a solicitação da dieta
@@ -179,6 +180,7 @@ Implementar
 <td>Gerar compra de produtos</td>
 <td>Tarefa</td>
 <td>
++ Selecionar itens da dieta para a compra  <br/> 
 + Redirecionar para o sistema do supermercado <br/> 
 </td>
 <td>
