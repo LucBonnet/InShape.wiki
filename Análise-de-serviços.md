@@ -75,7 +75,7 @@
 
 # Serviços
 
-![Serviços](https://github.com/LucBonnet/InShape/assets/121246731/c5684706-89fd-4dfc-a6e3-69afd3f38db5)
+![Serviços](https://github.com/LucBonnet/InShape/assets/125418231/3f69d22e-ae29-45d5-a707-d684ec50ca01)
 
 
 # Análise de gaps
