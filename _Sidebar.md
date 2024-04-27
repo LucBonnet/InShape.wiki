@@ -15,3 +15,4 @@
   - ### [[Estimativas]]
   - ### [[Análise de riscos]]
   - ### [[Cronograma e orçamento]]
+  - ### [[Quadro Kanban]]
