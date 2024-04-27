@@ -16,6 +16,6 @@
 - Diagrama de Classes
   - **Objetivo:** Descrever os atributos, métodos e relacionamento das classes do sistema
   - **Autor:** Toda a equipe
-- Github
+- [Github](https://github.com/LucBonnet/InShape/wiki)
   - **Objetivo:** Versionamento dos códigos e modelos
   - **Autor:** Toda a equipe
