@@ -130,7 +130,7 @@
 
 | << Interface Serviço >> <br/> ComprarProdutos |
 |-|
-| + Redirecionar para o sistema do supermercado <br/> &rarr; Input: <br/> produtos: array(string) <br/> nome_supermercado: string |
+| + Redirecionar para o sistema do supermercado <br/> &rarr; Input: <br/> &emsp; produtos: array(string) <br/> &emsp; nome_supermercado: string |
 | + Selecionar itens da dieta para compra <br/> &rarr; Input: produtos: array(string) |
 
 
