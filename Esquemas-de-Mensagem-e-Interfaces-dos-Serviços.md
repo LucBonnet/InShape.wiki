@@ -15,6 +15,13 @@
 | + Cadastrar aluno <br/> &rarr; Input: aluno: DadosAluno |
 | + Consultar aluno <br/> &rarr; Input: nome: string <br/> &larr; Output: aluno: DadosAluno |
 
+### Políticas e SLA's
+
+- O sistema deverá estar disponível 99% do tempo.
+- Um aluno não pode ter acesso às informações pessoais de outros alunos.
+- O sistema deverá consultar um aluno em um tempo menor à 1 segundo.
+- O sistema deverá cadastrar um aluno em um tempo menor à 1 segundo.
+
 ## Serviço Entidade Dieta
 
 | << Mensagem >> <br/> DadosDieta |
@@ -33,6 +40,12 @@
 | + Inserir dieta <br/> &rarr; Input: dieta: DadosDieta |
 | + Consultar dieta <br/> &rarr; Input: nome_aluno: string <br/> &larr; Output: dieta: DadosDieta |
 
+### Políticas e SLA's
+
+- O sistema deverá estar disponível 99% do tempo.
+- O sistema deverá consultar uma dita em um tempo menor à 3 segundos.
+- O sistema deverá cadastrar uma dieta em um tempo menor à 3 segundos.
+
 ## Serviço Entidade Plano de exercicios
 
 | << Mensagem >> <br/> DadosPlanoDeExercicios |
@@ -47,6 +60,12 @@
 |-|
 | + Inserir plano de exercícios <br/> &rarr; Input: plano_exercicios: DadosPlanoDeExercicios |
 | + Consultar plano de exercícios <br/> &rarr; Input: nome_aluno: string <br/> &larr; Output: plano_exercicios: DadosPlanoDeExercicios |
+
+### Políticas e SLA's
+
+- O sistema deverá estar disponível 99% do tempo.
+- O sistema deverá consultar um plano de exercícios em um tempo menor à 3 segundos.
+- O sistema deverá cadastrar um plano de exercícios em um tempo menor à 3 segundos.
 
 ## Serviço Entidade Nutricionista
 
@@ -64,6 +83,14 @@
 | + Consultar nutricionista  <br/> &rarr; Input: nome: string <br/> &larr; Output: nutricionista: DadosNutricionista |
 | + Consultar datas disponíveis <br/> &rarr; Input: nome: string <br/> &larr; Output: data_disponiveis: array(date) |
 
+### Políticas e SLA's
+
+- O sistema deverá estar disponível 99% do tempo.
+- Um nutricionista não pode ter acesso às informações pessoas e de consultas de outros nutricionistas.
+- O sistema deverá consultar um nutricionista em um tempo menor à 1 segundo.
+- O sistema deverá cadastrar um nutricionista em um tempo menor à 1 segundo.
+- O sistema deverá consultar as datas disponíveis do nutricionista em um tempo menor à 2 segundos.
+
 ## Serviço Entidade Personal Trainer
 
 | << Mensagem >> <br/> DadosPersonalTrainer |
@@ -80,6 +107,14 @@
 | + Consultar personal trainer <br/> &rarr; Input: nome: string <br/> &larr; Output: personal_trainer: DadosPersonalTrainer |
 | + Consultar datas disponíveis <br/> &rarr; Input: nome: string <br/> &larr; Output: data_disponiveis: array(date) |
 
+### Políticas e SLA's
+
+- O sistema deverá estar disponível 99% do tempo.
+- Um personal trainer não pode ter acesso às informações pessoas e de consultas de outros personal trainers.
+- O sistema deverá consultar um personal trainer em um tempo menor à 1 segundo.
+- O sistema deverá cadastrar um personal trainer em um tempo menor à 1 segundo.
+- O sistema deverá consultar as datas disponíveis do personal trainer em um tempo menor à 2 segundos.
+
 ## Serviço Entidade Solicitação
 
 | << Mensagem >> <br/> DadosSolicitacao |
@@ -95,6 +130,13 @@
 | + Consultar solicitação <br/> &rarr; Input: codigo: string <br/> &larr; Output: soliciacao: DadosSolicitacao |
 | + Exibir solicitações pendentes <br/> &rarr; Input: tipo_solicitacao: string <br/> &larr; Output: soliciacoes: array(DadosSolicitacao) |
 
+### Políticas e SLA's
+
+- O sistema deverá estar disponível 99% do tempo.
+- O sistema deverá consultar uma solicitação em um tempo menor à 1 segundo.
+- O sistema deverá cadastrar uma solicitação em um tempo menor à 1 segundo.
+- O sistema deverá exibir as solicitações pendentes em um tempo menor à 5 segundos.
+
 ## Serviço Entidade Consulta
 
 | << Mensagem >> <br/> DadosConsulta |
@@ -109,6 +151,14 @@
 | + Cadastrar consulta <br/> &rarr; Input: consulta: DadosConsulta <br/> &larr; Output: codigo: string |
 | + Obter consulta <br/> &rarr; Input: nome_profissional: string <br/> &larr; Output: consultas: array(DadosConsulta) |
 
+### Políticas e SLA's
+
+- O sistema deverá estar disponível 99% do tempo.
+- O sistema deverá obter uma consulta em um tempo menor à 1 segundo.
+- O sistema deverá cadastrar uma consulta em um tempo menor à 1 segundo.
+- O registro da consulta deve estar consistente entre os alunos, nutricionistas e personal trainers de forma transacional para garantir a criação de consultas simultâneas.
+- O sistema deverá suportar pelo menos 10 cadastros de consultas simultâneos.
+
 ## Serviço Utilitário Validar informações
 
 | << Mensagem >> <br/> DadosValidarInformacoes |
@@ -119,6 +169,12 @@
 | << Interface Serviço >> <br/> ValidarInformacoes |
 |-|
 | + Validar as informações <br/> &rarr; Input: informacao: string <br/> &larr; Output: resposta: boolean |
+
+### Políticas e SLA's
+
+- O sistema deverá estar disponível 99% do tempo.
+- O sistema deverá validar as informações em um tempo menor de 0.5 segundos.
+- O sistema deverá suportar no mínimo 100 requisições por segundo.
 
 ## Serviço Tarefa Gerar compra de produtos
 
@@ -132,5 +188,10 @@
 |-|
 | + Redirecionar para o sistema do supermercado <br/> &rarr; Input: <br/> &emsp; produtos: array(string) <br/> &emsp; nome_supermercado: string |
 | + Selecionar itens da dieta para compra <br/> &rarr; Input: produtos: array(string) |
+
+### Políticas e SLA's
+
+- O sistema deverá estar disponível 99% do tempo.
+- O sistema deverá selecionar os itens da dieta em um tempo menor de 2 segundos.
 
 
