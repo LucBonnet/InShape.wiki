@@ -14,14 +14,14 @@
 
 | ID | Risco | Fonte | Fase | Probabilidade | Impacto | Importância |
 |-|-|-|-|-|-|-|
-| R01 | Não encontrar academias dispostas a formar parcerias | Pessoas (mercado) | Definição | Baixa | Alto | Média |
-| R02 | Nenhum supermercado disponibilizar um sistema de compra de produtos | Pessoas (mercado) | Definição | Média | Baixo | Baixa |
-| R03 | A academia não ter os profissionais necessários para o projeto | Pessoas (cliente) | Definição | Média | Alto | Alta |
+| R01 | Não encontrar academias dispostas a formar parcerias | Pessoas (mercado) | Planejamento | Baixa | Alto | Média |
+| R02 | Nenhum supermercado disponibilizar um sistema de compra de produtos | Pessoas (mercado) | Planejamento | Média | Baixo | Baixa |
+| R03 | A academia não ter os profissionais necessários para o projeto | Pessoas (cliente) | Planejamento | Média | Alto | Alta |
 | R04 | Alterações nos processos geram um grande retrabalho por existir dois processos similares | Projeto (requisitos) | Modelagem | Baixa | Médio | Baixa |
 | R05 | Retrabalhos em entregas já finalizadas impactam nas entregas futuras causando atraso | Projeto (cronograma) | Modelagem | Baixa | Médio | Baixa |
 | R06 | Falta de experiência da equipe com os processos do modelo de orientação a serviços | Projeto (experiência) | Modelagem | Média | Médio | Média |
 | R07 | Dificuldade de integração com o sistema do supermercado | Tecnologia (software) | Implementação | Média | Baixo | Baixa |
-| R08 | Falta de experiência da equipe com a implantação do modelo de orientação a serviços | Tecnologia (experiência) | Modelagem | Média | Médio | Média |
+| R08 | Falta de experiência da equipe com a implantação do modelo de orientação a serviços | Tecnologia (experiência) | Implementação | Média | Médio | Média |
 | R09 | Falta de experiência da equipe com as integrações disponibilizadas pelo sistema dos supermercados | Tecnologia (experiência) | Implementação | Média | Baixo | Baixa |
 
 ## Planos de mitigação e contingência
