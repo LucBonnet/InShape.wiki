@@ -5,7 +5,7 @@
   - ### [[Diagrama de Casos de Uso]]
   - ### [[Requisitos Não Funcionais]]
   - ### [[Análise de serviços]]
-    - #### [[Esquemas de Mensagem e Interfaces dos Serviços]]
+  - ### [[Esquemas de Mensagem e Interfaces dos Serviços]]
 - ## Gestão
   - ### [Modelo de Processo Canvas](https://github.com/LucBonnet/InShape/wiki/Modelo-de-Processo-Canvas)
   - ### Plano de Gestão de Configuração
