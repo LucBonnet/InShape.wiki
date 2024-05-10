@@ -171,7 +171,7 @@
 - O registro da consulta deve estar consistente entre os alunos, nutricionistas e personal trainers de forma transacional para garantir a criação de consultas simultâneas.
 - O sistema deverá suportar pelo menos 10 cadastros de consultas simultâneos.
 
-![Consulta](https://github.com/LucBonnet/InShape/assets/36719698/56068e43-448a-4805-abe5-b2272b120094)
+![Consulta](https://github.com/LucBonnet/InShape/assets/36719698/3266d9fc-e985-4bd2-85b5-bcedf19dbae5)
 
 ## Serviço Utilitário Validar informações
 
