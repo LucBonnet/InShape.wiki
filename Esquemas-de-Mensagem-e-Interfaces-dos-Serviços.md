@@ -159,7 +159,7 @@
 
 ### Diagrama UML
 
-![Solicitação](https://github.com/LucBonnet/InShape/assets/36719698/8da98d2d-66b5-4040-b000-d636d6add058)
+![Solicitação](https://github.com/LucBonnet/InShape/assets/36719698/b2ad49bf-f949-4217-bcd9-24c9d9668077)
 
 ## Serviço Entidade Consulta
 
@@ -206,7 +206,7 @@
 
 ### Diagrama UML
 
-![ValidarInformacoes](https://github.com/LucBonnet/InShape/assets/36719698/1406bcc0-49b5-4e5a-83d5-86c9a3fb9ccf)
+![ValidarInformacoes](https://github.com/LucBonnet/InShape/assets/36719698/6efe51e3-e28a-4cb2-8ce6-be412e56aa12)
 
 ## Serviço Tarefa Gerar compra de produtos
 
@@ -228,4 +228,5 @@
 
 ### Diagrama UML
 
-![GerarCompra](https://github.com/LucBonnet/InShape/assets/36719698/596e0974-6df3-4c31-85c4-849a3639dec0)
+![GerarCompra](https://github.com/LucBonnet/InShape/assets/36719698/ea24719d-5ecc-41a8-9fd2-f797a7be7461)
+
