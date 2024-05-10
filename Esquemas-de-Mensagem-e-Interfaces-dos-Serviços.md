@@ -204,6 +204,10 @@
 - O sistema deverá validar as informações em um tempo menor de 0.5 segundos.
 - O sistema deverá suportar no mínimo 100 requisições por segundo.
 
+### Diagrama UML
+
+![ValidarInformacoes](https://github.com/LucBonnet/InShape/assets/36719698/1406bcc0-49b5-4e5a-83d5-86c9a3fb9ccf)
+
 ## Serviço Tarefa Gerar compra de produtos
 
 | << Mensagem >> <br/> DadosComprarProdutos |
@@ -221,3 +225,7 @@
 
 - O sistema deverá estar disponível 99% do tempo.
 - O sistema deverá selecionar os itens da dieta em um tempo menor de 2 segundos.
+
+### Diagrama UML
+
+![GerarCompra](https://github.com/LucBonnet/InShape/assets/36719698/596e0974-6df3-4c31-85c4-849a3639dec0)
