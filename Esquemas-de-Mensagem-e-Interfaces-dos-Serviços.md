@@ -223,6 +223,7 @@
 
 - O sistema deverá estar disponível 99% do tempo.
 - O sistema deverá selecionar os itens da dieta em um tempo menor de 2 segundos.
+- O sistema deverá garantir a integridade da comunicação com sistemas externos.
 
 ### Diagrama UML
 
