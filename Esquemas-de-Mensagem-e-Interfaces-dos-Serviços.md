@@ -22,7 +22,7 @@
 - O sistema deverá consultar um aluno em um tempo menor à 1 segundo.
 - O sistema deverá cadastrar um aluno em um tempo menor à 1 segundo.
 
-![Aluno](https://github.com/LucBonnet/InShape/assets/36719698/9f453acb-7bb0-4a84-bf09-97fa2b16dde8)
+![Aluno](https://github.com/LucBonnet/InShape/assets/36719698/ecdf0610-43d0-48f6-a0d7-53cc48ee3564)
 
 ## Serviço Entidade Dieta
 
@@ -48,6 +48,8 @@
 - O sistema deverá consultar uma dita em um tempo menor à 3 segundos.
 - O sistema deverá cadastrar uma dieta em um tempo menor à 3 segundos.
 
+![Dieta](https://github.com/LucBonnet/InShape/assets/36719698/6229d911-bec6-4d97-a6b7-b086c87e3e4f)
+
 ## Serviço Entidade Plano de exercicios
 
 | << Mensagem >> <br/> DadosPlanoDeExercicios |
@@ -68,6 +70,8 @@
 - O sistema deverá estar disponível 99% do tempo.
 - O sistema deverá consultar um plano de exercícios em um tempo menor à 3 segundos.
 - O sistema deverá cadastrar um plano de exercícios em um tempo menor à 3 segundos.
+
+![PlanoDeExercício](https://github.com/LucBonnet/InShape/assets/36719698/d86d0bef-a6eb-4bd3-9670-144419213a78)
 
 ## Serviço Entidade Nutricionista
 
@@ -93,6 +97,8 @@
 - O sistema deverá cadastrar um nutricionista em um tempo menor à 1 segundo.
 - O sistema deverá consultar as datas disponíveis do nutricionista em um tempo menor à 2 segundos.
 
+![Nutricionista](https://github.com/LucBonnet/InShape/assets/36719698/308cef2e-4e99-44e7-9980-10cd2e5e6db2)
+
 ## Serviço Entidade Personal Trainer
 
 | << Mensagem >> <br/> DadosPersonalTrainer |
@@ -116,6 +122,8 @@
 - O sistema deverá consultar um personal trainer em um tempo menor à 1 segundo.
 - O sistema deverá cadastrar um personal trainer em um tempo menor à 1 segundo.
 - O sistema deverá consultar as datas disponíveis do personal trainer em um tempo menor à 2 segundos.
+
+![PersonalTrainer](https://github.com/LucBonnet/InShape/assets/36719698/50e6f399-321e-45ed-baf6-18ff8ad7ccb0)
 
 ## Serviço Entidade Solicitação
 
