@@ -1,5 +1,3 @@
-# Esquemas de Mensagens dos Serviços
-
 ## Serviço Entidade Aluno
 
 | << Mensagem >> <br/> DadosAluno |
