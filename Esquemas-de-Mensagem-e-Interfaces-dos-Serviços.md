@@ -22,6 +22,8 @@
 - O sistema deverá consultar um aluno em um tempo menor à 1 segundo.
 - O sistema deverá cadastrar um aluno em um tempo menor à 1 segundo.
 
+### Diagrama UML
+
 ![Aluno](https://github.com/LucBonnet/InShape/assets/36719698/ecdf0610-43d0-48f6-a0d7-53cc48ee3564)
 
 ## Serviço Entidade Dieta
@@ -48,6 +50,8 @@
 - O sistema deverá consultar uma dita em um tempo menor à 3 segundos.
 - O sistema deverá cadastrar uma dieta em um tempo menor à 3 segundos.
 
+### Diagrama UML
+
 ![Dieta](https://github.com/LucBonnet/InShape/assets/36719698/6229d911-bec6-4d97-a6b7-b086c87e3e4f)
 
 ## Serviço Entidade Plano de exercicios
@@ -70,6 +74,8 @@
 - O sistema deverá estar disponível 99% do tempo.
 - O sistema deverá consultar um plano de exercícios em um tempo menor à 3 segundos.
 - O sistema deverá cadastrar um plano de exercícios em um tempo menor à 3 segundos.
+
+### Diagrama UML
 
 ![PlanoDeExercício](https://github.com/LucBonnet/InShape/assets/36719698/d86d0bef-a6eb-4bd3-9670-144419213a78)
 
@@ -97,6 +103,8 @@
 - O sistema deverá cadastrar um nutricionista em um tempo menor à 1 segundo.
 - O sistema deverá consultar as datas disponíveis do nutricionista em um tempo menor à 2 segundos.
 
+### Diagrama UML
+
 ![Nutricionista](https://github.com/LucBonnet/InShape/assets/36719698/308cef2e-4e99-44e7-9980-10cd2e5e6db2)
 
 ## Serviço Entidade Personal Trainer
@@ -123,7 +131,9 @@
 - O sistema deverá cadastrar um personal trainer em um tempo menor à 1 segundo.
 - O sistema deverá consultar as datas disponíveis do personal trainer em um tempo menor à 2 segundos.
 
-![PersonalTrainer](https://github.com/LucBonnet/InShape/assets/36719698/c2a51850-6cfa-4f4f-a351-bd1c000fecf7)
+### Diagrama UML
+
+![PersonalTrainer](https://github.com/LucBonnet/InShape/assets/36719698/abe7113b-f649-4e4b-a3a7-5fb8de0f4828)
 
 ## Serviço Entidade Solicitação
 
@@ -146,6 +156,8 @@
 - O sistema deverá consultar uma solicitação em um tempo menor à 1 segundo.
 - O sistema deverá cadastrar uma solicitação em um tempo menor à 1 segundo.
 - O sistema deverá exibir as solicitações pendentes em um tempo menor à 5 segundos.
+
+### Diagrama UML
 
 ![Solicitação](https://github.com/LucBonnet/InShape/assets/36719698/8da98d2d-66b5-4040-b000-d636d6add058)
 
@@ -170,6 +182,8 @@
 - O sistema deverá cadastrar uma consulta em um tempo menor à 1 segundo.
 - O registro da consulta deve estar consistente entre os alunos, nutricionistas e personal trainers de forma transacional para garantir a criação de consultas simultâneas.
 - O sistema deverá suportar pelo menos 10 cadastros de consultas simultâneos.
+
+### Diagrama UML
 
 ![Consulta](https://github.com/LucBonnet/InShape/assets/36719698/3266d9fc-e985-4bd2-85b5-bcedf19dbae5)
 
