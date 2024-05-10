@@ -147,6 +147,8 @@
 - O sistema deverá cadastrar uma solicitação em um tempo menor à 1 segundo.
 - O sistema deverá exibir as solicitações pendentes em um tempo menor à 5 segundos.
 
+![Solicitação](https://github.com/LucBonnet/InShape/assets/36719698/8da98d2d-66b5-4040-b000-d636d6add058)
+
 ## Serviço Entidade Consulta
 
 | << Mensagem >> <br/> DadosConsulta |
@@ -168,6 +170,8 @@
 - O sistema deverá cadastrar uma consulta em um tempo menor à 1 segundo.
 - O registro da consulta deve estar consistente entre os alunos, nutricionistas e personal trainers de forma transacional para garantir a criação de consultas simultâneas.
 - O sistema deverá suportar pelo menos 10 cadastros de consultas simultâneos.
+
+![Consulta](https://github.com/LucBonnet/InShape/assets/36719698/56068e43-448a-4805-abe5-b2272b120094)
 
 ## Serviço Utilitário Validar informações
 
