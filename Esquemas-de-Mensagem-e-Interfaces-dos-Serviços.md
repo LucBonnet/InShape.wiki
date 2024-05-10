@@ -123,7 +123,7 @@
 - O sistema deverá cadastrar um personal trainer em um tempo menor à 1 segundo.
 - O sistema deverá consultar as datas disponíveis do personal trainer em um tempo menor à 2 segundos.
 
-![PersonalTrainer](https://github.com/LucBonnet/InShape/assets/36719698/50e6f399-321e-45ed-baf6-18ff8ad7ccb0)
+![PersonalTrainer](https://github.com/LucBonnet/InShape/assets/36719698/c2a51850-6cfa-4f4f-a351-bd1c000fecf7)
 
 ## Serviço Entidade Solicitação
 
