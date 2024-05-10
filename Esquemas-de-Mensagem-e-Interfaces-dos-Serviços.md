@@ -22,6 +22,8 @@
 - O sistema deverá consultar um aluno em um tempo menor à 1 segundo.
 - O sistema deverá cadastrar um aluno em um tempo menor à 1 segundo.
 
+![Aluno](https://github.com/LucBonnet/InShape/assets/36719698/9f453acb-7bb0-4a84-bf09-97fa2b16dde8)
+
 ## Serviço Entidade Dieta
 
 | << Mensagem >> <br/> DadosDieta |
@@ -193,5 +195,3 @@
 
 - O sistema deverá estar disponível 99% do tempo.
 - O sistema deverá selecionar os itens da dieta em um tempo menor de 2 segundos.
-
-
